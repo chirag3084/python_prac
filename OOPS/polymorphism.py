@@ -3,7 +3,7 @@
 # print([1+2+3] + [4+7+7])
 
 class complex:
-    def __init__(self,img,real):
+    def __init__(self,real,img):
         self.real = real
         self.img = img
         
@@ -23,3 +23,5 @@ num2 = complex(4,5)
 num2.show()
 num3 = num1 + num2
 num3.show()
+
+

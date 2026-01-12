@@ -10,6 +10,7 @@ class Car:
 class ToyotaCar(Car):
     def __init__(self,brand):
         self.brand = brand
+        print(brand)
         
 class fortuner(ToyotaCar):
     def __init__(self,type):
@@ -17,5 +18,3 @@ class fortuner(ToyotaCar):
         
 car1 = fortuner("diesel")
 car1.start()
-
-

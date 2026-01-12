@@ -4,7 +4,7 @@ class Order:
         self.price = price
     
     def __gt__(self,odr2):
-        return self.price > odr2.price
+        return print(self.price > odr2.price)
     
         
 odr1 = Order("chips", 20)

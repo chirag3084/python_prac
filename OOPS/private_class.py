@@ -8,5 +8,5 @@ class Account:
         
 acc1 = Account(5757775,80908)
 print(acc1.acc_no)
-print(acc1.__acc_pass) # cannot access outside class
+# print(acc1.__acc_pass) # cannot access outside class
 print(acc1.reset_pass())

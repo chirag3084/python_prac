@@ -10,6 +10,7 @@ class Car:
 class ToyotaCar(Car):
     def __init__(self,name):
         self.name = name
+        print(self.name)
         
 car1 = ToyotaCar("fortuner")
 car2 = ToyotaCar("prius")
