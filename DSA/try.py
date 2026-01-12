@@ -11,3 +11,4 @@ while(start < end):
     end -= 1
 
 print(np)
+print(np)
